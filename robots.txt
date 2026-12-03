@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iyad0211.github.io/technologitty/sitemap.xml
