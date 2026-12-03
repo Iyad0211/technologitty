@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Technologitty تكنولوجيتي — تقنية وذكاء اصطناعي بلهجتنا</title>
+<meta name="description" content="أخبار التقنية ونصائح الذكاء الاصطناعي اليومية من تكنولوجيتي، مع فيديو لكل مقال.">
+<meta property="og:title" content="Technologitty تكنولوجيتي">
+<meta property="og:description" content="أخبار التقنية ونصائح الذكاء الاصطناعي اليومية، مع فيديو لكل مقال.">
+<meta property="og:image" content="og.jpg">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--panel:#121b31;--panel2:#18233f;--ink:#f3f6fb;--mut:#9fb0c9;--g:#3dff8f;--g2:#16c784;--v:#7c5cff;--line:rgba(61,255,143,.18)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 Cairo,Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:68px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{width:40px;height:40px}
+.brand b{font:800 20px/1 Inter,sans-serif;direction:ltr}
+.brand span{font:800 15px/1 Cairo;color:var(--g)}
+.soc{margin-inline-start:auto;display:flex;gap:8px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font:700 14px Inter,sans-serif;direction:ltr}
+.soc a:hover,.soc a:focus-visible{border-color:var(--g);color:var(--g);outline:none}
+.soc svg{width:16px;height:16px;fill:currentColor}
+.hero{position:relative;padding:44px 0 30px;overflow:hidden}
+.hero svg.board{position:absolute;inset:0;width:100%;height:100%;opacity:.22;pointer-events:none}
+.hero h1{position:relative;margin:0;font:800 clamp(30px,5vw,50px)/1.15 Cairo;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--g)}
+.hero p{position:relative;margin:10px 0 0;color:var(--mut);max-width:640px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px;position:relative}
+.tabs button,.search{font:700 15px Cairo;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:0 16px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--g);color:#06210f;border-color:var(--g)}
+.search{flex:1 1 200px;cursor:text;font-weight:500;font-size:16px}
+.search:focus,.tabs button:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;padding:18px 0 50px}
+.card{display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .15s,border-color .15s}
+.card:hover,.card:focus-visible{transform:translateY(-3px);border-color:var(--g);outline:none}
+.thumb{position:relative;aspect-ratio:16/10;background:#0e1628 center/cover no-repeat}
+.thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(11,18,32,.85))}
+.play{position:absolute;inset-inline-start:12px;bottom:12px;z-index:1;width:40px;height:40px;border-radius:50%;background:var(--g);display:grid;place-items:center}
+.play svg{width:16px;height:16px;fill:#06210f;margin-inline-start:-3px;transform:scaleX(-1)}
+.cb{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px}
+.meta{display:flex;gap:8px;align-items:center;font:600 13px Cairo;color:var(--mut)}
+.chip{padding:1px 10px;border-radius:999px;font:700 12px Cairo}
+.chip.news{background:rgba(124,92,255,.18);color:#b9a8ff}.chip.tip{background:rgba(61,255,143,.14);color:var(--g)}
+.card h3{margin:0;font:800 18px/1.45 Cairo}
+.card .en{font:500 13px/1.4 Inter;color:var(--mut);direction:ltr;text-align:start}
+.empty{padding:40px 0;color:var(--mut)}
+/* article */
+article{max-width:760px;margin:0 auto;padding:28px 0 60px}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--g);font:700 15px Cairo;text-decoration:none}
+.video{margin:14px auto 26px;width:min(380px,100%);aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.45);background:#000}
+.video iframe{width:100%;height:100%;border:0;display:block}
+article h1{margin:6px 0 4px;font:800 clamp(28px,4.4vw,40px)/1.25 Cairo;text-wrap:balance}
+article .sub{font:600 16px Inter;color:var(--mut);direction:ltr;text-align:start;margin:0 0 18px}
+article h2{font:800 22px Cairo;margin:28px 0 8px;color:var(--g)}
+.lead{font-size:19px}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ol.steps li{counter-increment:s;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 58px 12px 16px}
+ol.steps li::before{content:counter(s);position:absolute;inset-inline-start:14px;top:12px;width:30px;height:30px;border-radius:50%;border:2px solid var(--g);color:var(--g);display:grid;place-items:center;font:800 14px Inter}
+ul.facts{padding-inline-start:20px}ul.facts li::marker{color:var(--g)}
+.prompt{position:relative;background:var(--panel2);border:1px dashed var(--g2);border-radius:14px;padding:16px 16px 16px 92px;font-weight:700}
+.copy{position:absolute;inset-inline-end:10px;top:10px;min-height:40px;padding:0 14px;border-radius:10px;border:0;background:var(--g);color:#06210f;font:800 14px Cairo;cursor:pointer}
+.note{border-inline-start:4px solid var(--v);background:rgba(124,92,255,.1);padding:10px 14px;border-radius:8px;margin-top:16px}
+.enbox{direction:ltr;text-align:left;font:500 16px/1.65 Inter;color:#d5deec;background:var(--panel);border-radius:14px;padding:16px}
+.src{font-size:14px;color:var(--mut)}
+.follow{margin-top:34px;padding:20px;border-radius:18px;background:linear-gradient(135deg,#13224a,#0e1a33);border:1px solid var(--line);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.follow img{width:54px;height:54px}.follow p{margin:0;flex:1 1 220px;font-weight:700}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+@media(max-width:600px){.brand span{display:none}.soc a{padding:0 11px}.soc a b{display:none}.prompt{padding:54px 14px 14px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="./" aria-label="Technologitty home"><img src="logo.svg" alt=""><b>Technologitty</b><span>تكنولوجيتي</span></a>
+<nav class="soc" aria-label="Social links">
+<a href="https://www.youtube.com/@technologitty" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg><b>YouTube</b></a>
+<a href="https://www.instagram.com/technologitty" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.3-3.2a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg><b>Instagram</b></a>
+<a href="https://www.tiktok.com/@technologitty" rel="noopener" target="_blank"><svg viewBox="0 0 24 24"><path d="M14 2h3.2a5 5 0 0 0 4.3 4.3v3.3a8.2 8.2 0 0 1-4.3-1.3V15a7 7 0 1 1-7-7v3.3a3.7 3.7 0 1 0 3.8 3.7z"/></svg><b>TikTok</b></a>
+</nav></div></header>
+<main id="app" class="wrap"><p class="empty">جاري التحميل…</p></main>
+<footer><div class="wrap"><span>© <span id="yr"></span> Technologitty تكنولوجيتي · فيديوهات مقدّمة بأفاتار ذكاء اصطناعي</span><span dir="ltr">@technologitty</span></div></footer>
+<script>
+{
+const app=document.getElementById('app');document.getElementById('yr').textContent=new Date().getFullYear();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okId=v=>/^[A-Za-z0-9_-]{11}$/.test(v);
+const fmt=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('ar',{day:'numeric',month:'long',year:'numeric'})};
+const label={news:'خبر',tip:'نصيحة ذكاء اصطناعي'};
+const board='<svg class="board" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><g stroke="#3dff8f" stroke-width="2" fill="none"><path d="M0 60H180L220 100V260"/><path d="M1200 40H980L940 80V200H860"/><path d="M420 300V220L460 180H640"/><path d="M1200 250H1060"/></g><g fill="#3dff8f"><circle cx="220" cy="260" r="6"/><circle cx="860" cy="200" r="6"/><circle cx="640" cy="180" r="6"/><circle cx="1060" cy="250" r="6"/></g></svg>';
+let posts=[],filter='all',q='';
+function card(p){return `<a class="card" href="?p=${esc(p.v)}"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/${esc(p.v)}/hqdefault.jpg')"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div><div class="cb"><div class="meta"><span class="chip ${p.t==='news'?'news':'tip'}">${label[p.t]||''}</span><span>${esc(fmt(p.d))}</span></div><h3>${esc(p.ar)}</h3><div class="en">${esc(p.en)}</div></div></a>`}
+function list(){
+  const s=q.trim().toLowerCase();
+  const items=posts.filter(p=>(filter==='all'||p.t===filter)&&(!s||(p.ar+' '+p.en+' '+(p.lead||'')).toLowerCase().includes(s)));
+  document.getElementById('grid').innerHTML=items.length?items.map(card).join(''):'<p class="empty">ما في نتائج. جرّب كلمة ثانية.</p>';
+}
+function home(){
+  document.title='Technologitty تكنولوجيتي — تقنية وذكاء اصطناعي بلهجتنا';
+  app.innerHTML=`<section class="hero">${board}<h1>تقنية وذكاء اصطناعي <em>بلهجتنا</em></h1><p>كل يوم خبر تقني ونصيحة ذكاء اصطناعي، مكتوبة كمقال ومعها الفيديو. احفظ الموقع وارجع له كل يوم.</p>
+  <div class="tabs" role="group" aria-label="تصفية"><button data-f="all" aria-pressed="true">الكل</button><button data-f="news" aria-pressed="false">أخبار</button><button data-f="tip" aria-pressed="false">نصائح الذكاء الاصطناعي</button><input class="search" id="q" type="search" placeholder="ابحث… مثلاً واتساب" aria-label="بحث"></div></section><section class="grid" id="grid"></section>`;
+  app.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.f;app.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-pressed',x===b));list()}));
+  const qi=document.getElementById('q');qi.value=q;qi.addEventListener('input',()=>{q=qi.value;list()});
+  list();
+}
+function post(p){
+  document.title=p.ar+' | Technologitty';
+  const steps=p.steps?`<h2>الخطوات</h2><ol class="steps">${p.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:'';
+  const facts=p.facts?`<h2>أهم التفاصيل</h2><ul class="facts">${p.facts.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'';
+  const prompt=p.prompt?`<h2>انسخ الطلب وجرّبه</h2><div class="prompt"><button class="copy" type="button">نسخ</button><span id="pt">${esc(p.prompt)}</span></div>`:'';
+  const more=posts.filter(x=>x.v!==p.v&&x.t===p.t).slice(0,3);
+  app.innerHTML=`<article><a class="back" href="./">→ كل المقالات</a>
+  <div class="meta"><span class="chip ${p.t==='news'?'news':'tip'}">${label[p.t]||''}</span><span>${esc(fmt(p.d))}</span></div>
+  <h1>${esc(p.ar)}</h1><p class="sub">${esc(p.en)}</p>
+  <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${esc(p.v)}?rel=0&playsinline=1" title="${esc(p.ar)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <p class="lead">${esc(p.lead)}</p>${steps}${facts}${prompt}
+  ${p.note?`<div class="note">${esc(p.note)}</div>`:''}${p.q?`<p><b>سؤال لك:</b> ${esc(p.q)} شاركنا رأيك في التعليقات على الفيديو.</p>`:''}
+  <h2>In English</h2><div class="enbox">${esc(p.enp)}</div>${p.src?`<p class="src">المصدر: ${esc(p.src)}</p>`:''}
+  <div class="follow"><img src="logo.svg" alt=""><p>تابع تكنولوجيتي عشان توصلك نصيحة وخبر كل يوم</p><nav class="soc"><a href="https://www.youtube.com/@technologitty" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/technologitty" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@technologitty" target="_blank" rel="noopener">TikTok</a></nav></div>
+  ${more.length?`<h2>اقرأ كمان</h2><div class="grid" style="padding-top:6px">${more.map(card).join('')}</div>`:''}</article>`;
+  const c=app.querySelector('.copy');if(c)c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(p.prompt);c.textContent='تم النسخ ✓'}catch(e){c.textContent='انسخ يدوياً'}setTimeout(()=>c.textContent='نسخ',1800)});
+  window.scrollTo(0,0);
+}
+function route(){const id=new URLSearchParams(location.search).get('p');const p=id&&okId(id)&&posts.find(x=>x.v===id);p?post(p):home()}
+fetch('posts.json?'+Date.now()).then(r=>r.json()).then(d=>{posts=d.filter(p=>okId(p.v)).sort((a,b)=>b.d.localeCompare(a.d));route()}).catch(()=>{app.innerHTML='<p class="empty">ما قدرنا نحمّل المقالات. حدّث الصفحة.</p>'});
+}
+</script>
+</body>
+</html>
