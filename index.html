@@ -45,7 +45,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.88);backdrop-fi
 .thumb{position:relative;aspect-ratio:16/10;background:#0e1628 center/cover no-repeat}
 .thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(11,18,32,.85))}
 .play{position:absolute;inset-inline-start:12px;bottom:12px;z-index:1;width:40px;height:40px;border-radius:50%;background:var(--g);display:grid;place-items:center}
-.play svg{width:16px;height:16px;fill:#06210f;margin-inline-start:-3px;transform:scaleX(-1)}
+.play svg{width:16px;height:16px;fill:#06210f;margin-inline-start:-3px}
 .cb{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px}
 .meta{display:flex;gap:8px;align-items:center;font:600 13px Cairo;color:var(--mut)}
 .chip{padding:1px 10px;border-radius:999px;font:700 12px Cairo}
@@ -98,7 +98,7 @@ const fmt=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).
 const label={news:'خبر',tip:'نصيحة ذكاء اصطناعي'};
 const board='<svg class="board" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><g stroke="#3dff8f" stroke-width="2" fill="none"><path d="M0 60H180L220 100V260"/><path d="M1200 40H980L940 80V200H860"/><path d="M420 300V220L460 180H640"/><path d="M1200 250H1060"/></g><g fill="#3dff8f"><circle cx="220" cy="260" r="6"/><circle cx="860" cy="200" r="6"/><circle cx="640" cy="180" r="6"/><circle cx="1060" cy="250" r="6"/></g></svg>';
 let posts=[],filter='all',q='';
-function card(p){return `<a class="card" href="?p=${esc(p.v)}"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/${esc(p.v)}/hqdefault.jpg')"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div><div class="cb"><div class="meta"><span class="chip ${p.t==='news'?'news':'tip'}">${label[p.t]||''}</span><span>${esc(fmt(p.d))}</span></div><h3>${esc(p.ar)}</h3><div class="en">${esc(p.en)}</div></div></a>`}
+function card(p){return `<a class="card" href="?p=${esc(p.v)}"><div class="thumb" style="background-image:url('https://i.ytimg.com/vi/${esc(p.v)}/hqdefault.jpg'),url('og.jpg')"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></div><div class="cb"><div class="meta"><span class="chip ${p.t==='news'?'news':'tip'}">${label[p.t]||''}</span><span>${esc(fmt(p.d))}</span></div><h3>${esc(p.ar)}</h3><div class="en">${esc(p.en)}</div></div></a>`}
 function list(){
   const s=q.trim().toLowerCase();
   const items=posts.filter(p=>(filter==='all'||p.t===filter)&&(!s||(p.ar+' '+p.en+' '+(p.lead||'')).toLowerCase().includes(s)));
